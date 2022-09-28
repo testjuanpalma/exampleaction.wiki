@@ -11,6 +11,10 @@ We have the largest inventory of fan favorite items on the web. And if we don't 
 
 ![video](/images/video.mp4)
 
+<video width="320" height="240" controls>
+  <source src="/images/video.mov" type="/images/video/mp4">
+</video>
+
 <div class="ratio ratio-1x1" style="max-width:800px">
 <video  width="400px" height="auto" controls>
   <source src="/images/video.mp4" type="video/mp4">
