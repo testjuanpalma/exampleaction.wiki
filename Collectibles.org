@@ -21,3 +21,18 @@ We have the largest inventory of fan favorite items on the web. And if we don't 
   Your browser does not support the video tag.
 </video>
 </div>
+
+
+
+![video](/images/asas.mov)
+
+<video width="320" height="240" controls>
+  <source src="/images/asas.mov" type="/images/asas.mov">
+</video>
+
+<div class="ratio ratio-1x1" style="max-width:800px">
+<video  width="400px" height="auto" controls>
+  <source src="/images/asas.mov" type="/images/asas.mov">
+  Your browser does not support the video tag.
+</video>
+</div>
